@@ -1,16 +1,16 @@
 {
-    "version": "2026.1.13",
+    "version": "2026.3.26",
     "description": "High-performance file copying CLI with intelligent transfer optimization.",
     "homepage": "https://kopiorapido.com",
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/KredoKodo/KopioRapido-releases/releases/download/v2026.1.13/kopiorapido-cli-windows-x64-2026.1.13.zip",
-            "hash": "41dc9c3e38db94a1b8320739ff671130e70efd31573d333bddbaf7602b9a1e81"
+            "url": "https://github.com/KredoKodo/KopioRapido-releases/releases/download/v2026.3.26/kopiorapido-cli-windows-x64-2026.3.26.zip",
+            "hash": "902e5cef2138876987fb7ed86615d765233a3e28ac2a79082b494bf8d6f8f984"
         },
         "arm64": {
-            "url": "https://github.com/KredoKodo/KopioRapido-releases/releases/download/v2026.1.13/kopiorapido-cli-windows-arm64-2026.1.13.zip",
-            "hash": "c5bb32541deaad7ab1a11cbd4c5230cc53bdcccccb7bf856c4090b8e3c5cf8bc"
+            "url": "https://github.com/KredoKodo/KopioRapido-releases/releases/download/v2026.3.26/kopiorapido-cli-windows-arm64-2026.3.26.zip",
+            "hash": "caf57b8638e38040343da0673dcc0d2111102f379a123d670940a4d9a1af5d64"
         }
     },
     "bin": "kp.exe",
